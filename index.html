@@ -1,0 +1,879 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>Waypoint Church Band &amp; Sound (AV) Rewind 2026</title>
+<meta name="theme-color" content="#0F2233">
+<style>
+:root{/* Waypoint RDU Theme Palette */--accent:#D8A84E;--ink:#0F2233;--cream:#F7F5F0;--sun:var(--accent);--coral:#D96B52;--orchid:#6C8EAD;--sky:#4FA3B8;--blush:#8FB8A8}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth;scroll-snap-type:y proximity;-webkit-text-size-adjust:100%}
+body{margin:0;background:var(--ink);color:var(--cream);font-family:ui-sans-serif,system-ui,-apple-system,"Segoe UI",Roboto,"Helvetica Neue",Arial,sans-serif;-webkit-font-smoothing:antialiased;line-height:1.35}
+.s{min-height:100vh;min-height:100svh;padding:clamp(56px,10vh,110px) 22px;display:flex;flex-direction:column;justify-content:center;scroll-snap-align:start;position:relative;overflow:hidden}
+.wrap{width:100%;max-width:640px;margin:0 auto;position:relative;z-index:1}
+.c-ink{background:var(--ink);color:var(--cream)}
+.c-sun{background:var(--sun);color:var(--ink)}
+.c-coral{background:var(--coral);color:var(--ink)}
+.c-orchid{background:var(--orchid);color:var(--ink)}
+.c-accent{background:var(--accent);color:var(--ink)}
+.c-sky{background:var(--sky);color:var(--ink)}
+.c-blush{background:var(--blush);color:var(--ink)}
+.c-cream{background:var(--cream);color:var(--ink)}
+.keyline{margin:22px 0 0;font-size:clamp(17px,4.4vw,21px);font-weight:700}.keyline b{font-weight:900}.big.yes{color:var(--accent)}
+.ppl{display:grid;grid-template-columns:1fr 1fr;gap:12px}.ppl .tile b{font-size:clamp(19px,5vw,24px);letter-spacing:-.01em;line-height:1.1}.ppl .tile em{display:block;font-style:normal;font-size:13px;font-weight:800;opacity:.6;letter-spacing:.12em;text-transform:uppercase;margin-top:10px}.ppl .tile strong{display:block;font-size:44px;font-weight:900;line-height:1;margin-top:2px;color:var(--sun)}
+.c-sun .tile{border-color:rgba(13,11,20,.2);background:rgba(13,11,20,.06)}.c-sun .ppl .tile strong{color:var(--ink)}
+.c-night{background:radial-gradient(120% 90% at 20% 0%,#3b1f6b 0%,#150f26 55%,#0d0b14 100%);color:var(--cream)}
+.kicker{font-size:12px;letter-spacing:.2em;text-transform:uppercase;font-weight:800;opacity:.72;margin:0 0 14px}
+h1{font-size:clamp(54px,17vw,128px);line-height:.9;font-weight:900;letter-spacing:-.04em;margin:0 0 22px;text-wrap:balance}
+h2{font-size:clamp(38px,11vw,84px);line-height:.95;font-weight:900;letter-spacing:-.035em;margin:0 0 26px;text-wrap:balance}
+h2 em,h1 em{font-style:normal;text-decoration:underline;text-decoration-thickness:.09em;text-underline-offset:.08em}
+.lede{font-size:clamp(17px,4.4vw,22px);font-weight:600;max-width:34ch;margin:0 0 30px;opacity:.92}
+.intro{font-size:clamp(16px,4vw,19px);font-weight:600;margin:-8px 0 24px;max-width:40ch;opacity:.85}
+.cue{margin:34px 0 0;font-size:13px;letter-spacing:.18em;text-transform:uppercase;font-weight:800;opacity:.6;animation:bob 2s ease-in-out infinite}
+@keyframes bob{50%{transform:translateY(6px)}}
+.tiles{display:grid;grid-template-columns:1fr 1fr;gap:12px}
+.tile{border:1.5px solid rgba(255,246,229,.18);border-radius:22px;padding:18px 18px 16px;background:rgba(255,246,229,.04)}
+.tile b{display:block;font-size:clamp(40px,11vw,60px);font-weight:900;letter-spacing:-.03em;line-height:1}
+.tile span{display:block;margin-top:6px;font-size:14px;font-weight:600;opacity:.7}
+/* reveal */
+.rv{opacity:0;transform:translateY(26px);transition:opacity .7s cubic-bezier(.2,.7,.2,1) var(--d,0ms),transform .7s cubic-bezier(.2,.7,.2,1) var(--d,0ms)}
+.rv.in{opacity:1;transform:none}
+@media (prefers-reduced-motion:reduce){.rv{opacity:1;transform:none;transition:none}.cue,.sh{animation:none!important}html{scroll-behavior:auto}}
+/* ranked list */
+.rank{list-style:none;margin:0;padding:0;display:grid;gap:14px}
+.rank li{display:grid;grid-template-columns:34px 1fr auto;column-gap:10px;row-gap:6px;align-items:baseline}
+.rank .n{font-weight:900;font-size:20px;opacity:.55}
+.rank .t{font-weight:800;font-size:clamp(18px,5vw,24px);letter-spacing:-.01em}
+.rank .c{font-weight:900;font-size:clamp(18px,5vw,24px)}
+.rank .bar{grid-column:2/4;height:9px;border-radius:99px;background:currentColor;opacity:.9;width:0;transition:width 1s cubic-bezier(.2,.7,.2,1) calc(var(--d,0ms) + 200ms)}
+.rank li.in .bar{width:calc(var(--w)*1%)}
+.rank .sub{grid-column:2/4;font-size:14px;font-weight:600;opacity:.7;margin-top:-2px}
+.rank.compact li{grid-template-columns:1fr auto}
+.rank.compact .bar{grid-column:1/3}
+/* cards */
+.cards{display:grid;gap:12px}
+.card{border-radius:24px;padding:20px;background:rgba(13,11,20,.09);border:1.5px solid rgba(13,11,20,.14)}
+.c-ink .card,.c-night .card{background:rgba(255,246,229,.06);border-color:rgba(255,246,229,.16)}
+.card h3{margin:0 0 4px;font-size:clamp(22px,6vw,30px);font-weight:900;letter-spacing:-.02em}
+.card p{margin:0;font-weight:600;opacity:.85}
+.big{font-size:clamp(88px,30vw,190px);font-weight:900;letter-spacing:-.06em;line-height:.85;margin:0 0 6px}
+.pill{display:inline-block;padding:6px 12px;border-radius:99px;font-size:13px;font-weight:800;border:1.5px solid currentColor;margin:4px 6px 0 0}
+.pill.fill{background:var(--ink);color:var(--cream);border-color:var(--ink)}
+.c-ink .pill.fill,.c-night .pill.fill{background:var(--cream);color:var(--ink);border-color:var(--cream)}
+.podium{display:grid;gap:12px;margin-bottom:22px}
+.podium .card{display:flex;align-items:center;justify-content:space-between;gap:14px;padding:22px}
+.podium .num{font-size:clamp(56px,16vw,92px);font-weight:900;letter-spacing:-.05em;line-height:.9}
+.podium .card:first-child{background:var(--ink);color:var(--cream);border-color:var(--ink)}
+.flames{display:flex;flex-wrap:wrap;gap:6px;margin-top:10px}
+.flames i{width:14px;height:14px;border-radius:50%;background:currentColor;display:block}
+.grid3{display:grid;gap:14px}
+@media(min-width:760px){.grid3{grid-template-columns:repeat(3,1fr)}.wrap.wide{max-width:980px}}
+.foot{font-size:13px;font-weight:700;opacity:.6;margin-top:36px}
+.shout{font-size:clamp(34px,10vw,70px);font-weight:900;letter-spacing:-.035em;line-height:.95;color:var(--sun);margin:24px 0 10px;text-wrap:balance}
+.quote{font-size:clamp(22px,6vw,34px);font-weight:800;letter-spacing:-.02em;line-height:1.15;margin:0 0 22px;text-wrap:pretty}
+.avatar{width:92px;height:92px;border-radius:50%;display:grid;place-items:center;background:var(--ink);color:var(--sun);font-weight:900;font-size:36px;margin-bottom:16px}
+a.top{color:inherit;font-weight:800;font-size:13px;letter-spacing:.14em;text-transform:uppercase;text-decoration:none;opacity:.7;display:inline-block;margin-top:20px}
+/* shapes */
+.shapes{position:absolute;inset:0;pointer-events:none;overflow:hidden}
+.sh{position:absolute;display:block;opacity:.95;animation:fl 9s ease-in-out infinite}
+.sh.a{width:84px;height:84px;background:var(--sun);right:-10px;top:8%;border-radius:50%}
+.sh.b{width:64px;height:64px;background:var(--accent);right:26%;top:3%;transform:rotate(45deg);animation-delay:-2s}
+.sh.c{width:70px;height:70px;background:var(--orchid);right:8%;bottom:14%;border-radius:0 100% 100% 0;animation-delay:-4s}
+.sh.d{width:54px;height:54px;background:var(--coral);left:-14px;bottom:9%;border-radius:12px;animation-delay:-6s}
+.sh.e{width:46px;height:46px;background:var(--sky);right:34%;bottom:5%;clip-path:polygon(0 0,100% 50%,0 100%);animation-delay:-3s}
+@keyframes fl{50%{transform:translateY(-14px) rotate(8deg)}}
+.hero .wrap{padding-top:10px}
+/* editor */
+body[data-editor="off"] #wr-edit-btn,body[data-editor="off"] #wr-panel{display:none!important}
+#wr-edit-btn{position:fixed;right:16px;bottom:16px;z-index:50;border:0;border-radius:99px;padding:13px 20px;font:800 14px/1 inherit;background:var(--cream);color:var(--ink);box-shadow:0 6px 24px rgba(0,0,0,.35);cursor:pointer}
+#wr-panel{position:fixed;z-index:60;background:#17141f;color:var(--cream);display:none;flex-direction:column;box-shadow:0 0 60px rgba(0,0,0,.6);left:0;right:0;bottom:0;height:86vh;border-radius:22px 22px 0 0;font-size:15px;scroll-snap-align:none}
+#wr-panel.open{display:flex}
+@media(min-width:820px){#wr-panel{left:auto;top:0;height:100vh;width:460px;border-radius:0}}
+.wr-head{display:flex;align-items:center;justify-content:space-between;padding:14px 16px;border-bottom:1px solid #2c2838}
+.wr-head b{font-size:16px}
+.wr-x{background:none;border:0;color:var(--cream);font-size:26px;cursor:pointer;line-height:1}
+.wr-tabs{display:flex;gap:6px;padding:10px 12px 0}
+.wr-tabs button{flex:1;padding:9px;border:0;border-radius:10px 10px 0 0;background:#221e2d;color:#b8b2c8;font-weight:800;cursor:pointer}
+.wr-tabs button.on{background:var(--sun);color:var(--ink)}
+.wr-body{flex:1;overflow:auto;padding:14px 16px 24px}
+.wr-pane{display:none}.wr-pane.on{display:block}
+.wr-note{background:#221e2d;border-radius:12px;padding:10px 12px;font-size:13px;color:#cfc8e0;margin:0 0 14px}
+#wr-panel details{border:1px solid #2c2838;border-radius:14px;margin:0 0 10px;background:#1c1826}
+#wr-panel summary{padding:12px 14px;font-weight:800;cursor:pointer}
+#wr-panel details>div{padding:0 14px 14px}
+#wr-panel label{display:block;font-size:12px;font-weight:700;color:#b8b2c8;margin:12px 0 5px}
+#wr-panel input[type=text],#wr-panel input[type=number],#wr-panel textarea,#wr-panel select{width:100%;background:#0f0d16;color:var(--cream);border:1px solid #3a3550;border-radius:10px;padding:10px;font:inherit;font-size:15px}
+#wr-panel textarea{min-height:110px;font-family:ui-monospace,SFMono-Regular,Menlo,monospace;font-size:13px;line-height:1.5;white-space:pre}
+#wr-panel .hint{font-size:12px;color:#8f89a3;margin-top:4px}
+.wr-foot{display:flex;flex-wrap:wrap;gap:8px;padding:12px 16px;border-top:1px solid #2c2838}
+.wr-foot button,.wr-btn{border:0;border-radius:10px;padding:10px 12px;font-weight:800;cursor:pointer;background:#2c2838;color:var(--cream);font-size:13px}
+.wr-foot button.pri,.wr-btn.pri{background:var(--sun);color:var(--ink)}
+.wr-row{display:flex;gap:8px;flex-wrap:wrap;margin:8px 0}
+#wr-toast{position:fixed;left:50%;bottom:78px;transform:translateX(-50%);background:var(--cream);color:var(--ink);padding:10px 16px;border-radius:99px;font-weight:800;font-size:14px;z-index:80;opacity:0;pointer-events:none;transition:opacity .3s}
+#wr-toast.on{opacity:1}
+@page{size:450px 800px;margin:0}
+@media print{#wr-edit-btn,#wr-panel,.cue{display:none!important}html,body{-webkit-print-color-adjust:exact;print-color-adjust:exact}.rv{opacity:1!important;transform:none!important}.s{min-height:800px;break-after:page;break-inside:avoid}}
+
+</style>
+</head>
+<body data-mode="combined">
+<script type="application/json" id="rewind-data">
+{
+  "meta": {
+    "church": "Waypoint Church",
+    "team": "Band & Sound (AV)",
+    "year": "2026",
+    "closingLine": ""
+  },
+  "overview": {
+    "sundays": 51,
+    "gatherings": 51,
+    "people": 25,
+    "songs": 95
+  },
+  "extra": {
+    "totalSongPerformances": 234,
+    "avgSongsPerSunday": "4.6",
+    "biggestSetlistCount": 6,
+    "biggestSetlistDates": "Apr 5, Jul 19, Sept 20 & Nov 8",
+    "bandSundayAppearances": 283,
+    "avgBandSize": "5.5",
+    "largestBandCount": 8,
+    "largestBandDates": "Apr 5 & Oct 11",
+    "soundSundayAppearances": 52,
+    "totalVolunteerSundays": 335,
+    "busiestMonths": [
+      [
+        "November",
+        "31 Band \u00b7 5 Sound (AV) across 5 Sundays",
+        36
+      ],
+      [
+        "August",
+        "29 Band \u00b7 6 Sound (AV) across 5 Sundays",
+        35
+      ],
+      [
+        "May",
+        "25 Band \u00b7 5 Sound (AV) across 5 Sundays",
+        30
+      ],
+      [
+        "October",
+        "26 Band \u00b7 4 Sound (AV) across 4 Sundays",
+        30
+      ]
+    ],
+    "oneTimeSongsCount": 44,
+    "repeatSongsCount": 51,
+    "duos": [
+      [
+        "Scott Wooten & Sharon Lassiter",
+        "Bass Guitar & Keys",
+        17
+      ],
+      [
+        "Genia Holder-Cozart & Sharon Lassiter",
+        "Vocals & Keys",
+        16
+      ],
+      [
+        "Artur Panzo & Sharon Lassiter",
+        "Drums & Keys",
+        15
+      ],
+      [
+        "Sharon Lassiter & Young Lee",
+        "Keys & Worship Leader",
+        14
+      ],
+      [
+        "Artur Panzo & Scott Wooten",
+        "Drums & Bass Guitar",
+        14
+      ]
+    ],
+    "tempos": {
+      "fastest": [
+        [
+          "Who You Say I Am",
+          "172 BPM"
+        ],
+        [
+          "Alive In Us",
+          "170 BPM"
+        ],
+        [
+          "Promises",
+          "169 BPM"
+        ]
+      ],
+      "slowest": [
+        [
+          "Agnus Dei",
+          "60 BPM"
+        ],
+        [
+          "Thank You Jesus For The Blood",
+          "61 BPM"
+        ],
+        [
+          "You're Beautiful (Live)",
+          "62.5 BPM"
+        ]
+      ]
+    }
+  },
+  "band": {
+    "sundays": 51,
+    "gatherings": 51,
+    "people": 22,
+    "roster": [
+      [
+        "Sharon Lassiter",
+        "Keys",
+        33
+      ],
+      [
+        "Young Lee",
+        "Worship Leader \u00b7 Keys \u00b7 Vocals",
+        26
+      ],
+      [
+        "Scott Wooten",
+        "Bass Guitar",
+        24
+      ],
+      [
+        "Jina Yoo",
+        "Worship Leader \u00b7 Acoustic Guitar \u00b7 Percussion",
+        23
+      ],
+      [
+        "Genia Holder-Cozart",
+        "Worship Leader \u00b7 Vocals",
+        20
+      ],
+      [
+        "Artur Panzo",
+        "Drums",
+        18
+      ],
+      [
+        "Seikou Njie",
+        "Vocals \u00b7 Acoustic Guitar \u00b7 Percussion",
+        18
+      ],
+      [
+        "Andy Bonner",
+        "Violin",
+        15
+      ],
+      [
+        "Katie Walker",
+        "Vocals \u00b7 Acoustic Guitar \u00b7 Bass Guitar",
+        10
+      ],
+      [
+        "Steve Kuenzli",
+        "Acoustic Guitar \u00b7 Bass Guitar",
+        10
+      ],
+      [
+        "Eric Chow",
+        "Bass Guitar",
+        9
+      ],
+      [
+        "Franklin McMahan",
+        "Vocals \u00b7 Percussion",
+        9
+      ],
+      [
+        "Greg Carpenter",
+        "Drums \u00b7 Percussion",
+        9
+      ],
+      [
+        "Nathan Walker",
+        "Worship Leader \u00b7 Electric \u00b7 Acoustic \u00b7 Bass \u00b7 Drums",
+        9
+      ],
+      [
+        "Payton West",
+        "Vocals",
+        9
+      ],
+      [
+        "Lacy Uthe",
+        "Vocals",
+        8
+      ],
+      [
+        "Sandra Cheung",
+        "Keys",
+        8
+      ],
+      [
+        "Alan Love",
+        "Vocals",
+        7
+      ],
+      [
+        "Young-Hyun Moon",
+        "Acoustic Guitar",
+        6
+      ],
+      [
+        "Grace Chow",
+        "Violin",
+        5
+      ],
+      [
+        "Ava Marie Cornette",
+        "Vocals",
+        4
+      ],
+      [
+        "Kelvin Chiong",
+        "Acoustic Guitar",
+        3
+      ]
+    ],
+    "streaks": [
+      [
+        "Sharon Lassiter",
+        "Keys",
+        5
+      ],
+      [
+        "Young Lee",
+        "Worship Leader \u00b7 Keys \u00b7 Vocals",
+        4
+      ],
+      [
+        "Artur Panzo",
+        "Drums",
+        3
+      ],
+      [
+        "Genia Holder-Cozart",
+        "Worship Leader \u00b7 Vocals",
+        3
+      ]
+    ],
+    "newCount": 4,
+    "newSundays": 30,
+    "newRoles": "bass guitar, percussion, violin, and vocals",
+    "newPeople": [
+      [
+        "Eric Chow",
+        "Bass Guitar",
+        9
+      ],
+      [
+        "Franklin McMahan",
+        "Vocals \u00b7 Percussion",
+        9
+      ],
+      [
+        "Alan Love",
+        "Vocals",
+        7
+      ],
+      [
+        "Grace Chow",
+        "Violin",
+        5
+      ]
+    ],
+    "songs": 95,
+    "topSongs": [
+      [
+        "Doxology in C",
+        26
+      ],
+      [
+        "Trust In God",
+        8
+      ],
+      [
+        "Build My Life",
+        6
+      ],
+      [
+        "Goodness Of God",
+        6
+      ],
+      [
+        "King Of Kings",
+        6
+      ],
+      [
+        "Abide",
+        5
+      ],
+      [
+        "Bless God",
+        5
+      ],
+      [
+        "Poetry",
+        5
+      ],
+      [
+        "Promises",
+        5
+      ],
+      [
+        "Sing With All Your Heart",
+        5
+      ]
+    ],
+    "newSongs": 19,
+    "topNewSongs": [
+      [
+        "Trust In God",
+        "Jan 11",
+        8
+      ],
+      [
+        "When I Think About The Lord",
+        "Jun 7",
+        5
+      ],
+      [
+        "Christ Be Magnified",
+        "Apr 12",
+        4
+      ],
+      [
+        "Praise",
+        "Feb 8",
+        4
+      ],
+      [
+        "Grace Will Prevail",
+        "Sept 13",
+        3
+      ],
+      [
+        "Abide (Christmas)",
+        "Dec 6",
+        2
+      ],
+      [
+        "Agnus Dei",
+        "Jul 19",
+        2
+      ],
+      [
+        "Available",
+        "May 10",
+        2
+      ],
+      [
+        "God So Loved",
+        "Feb 15",
+        2
+      ],
+      [
+        "Shout To The Lord",
+        "Sept 6",
+        2
+      ],
+      [
+        "You're Beautiful (Live)",
+        "Nov 22",
+        2
+      ]
+    ],
+    "welcomeBack": {
+      "name": "Steve Kuenzli",
+      "role": "Acoustic Guitar \u00b7 Bass Guitar",
+      "sundays": 10,
+      "note": "Welcomed back to the team following shoulder surgery recovery!"
+    }
+  },
+  "sound": {
+    "sundays": 51,
+    "gatherings": 51,
+    "people": 5,
+    "roster": [
+      [
+        "Owen Osborne",
+        "Sound \u00b7 Livestream",
+        18
+      ],
+      [
+        "Bruce Ricketts",
+        "Sound",
+        16
+      ],
+      [
+        "Greg Carpenter",
+        "Sound \u00b7 Drums",
+        8
+      ],
+      [
+        "Katie Walker",
+        "Sound \u00b7 Band \u00b7 Vocals",
+        7
+      ],
+      [
+        "Ben Shaw",
+        "Sound",
+        3
+      ]
+    ],
+    "streaks": [
+      [
+        "Owen Osborne",
+        "Sound \u00b7 Livestream",
+        3
+      ]
+    ]
+  },
+  "unlocked": {
+    "variety": [
+      [
+        "Nathan Walker",
+        "Worship Leader, Electric, Acoustic, Bass, Drums",
+        5
+      ],
+      [
+        "Jina Yoo",
+        "Worship Leader, Acoustic Guitar, Vocals, Percussion",
+        4
+      ],
+      [
+        "Katie Walker",
+        "Vocals, Sound, Acoustic Guitar, Bass Guitar",
+        4
+      ]
+    ],
+    "leaders": [
+      [
+        "Young Lee",
+        "Abide \u00b7 3 Sundays",
+        "D",
+        72,
+        20
+      ],
+      [
+        "Jina Yoo",
+        "Trust In God \u00b7 5 Sundays",
+        "D",
+        60,
+        15
+      ],
+      [
+        "Genia Holder-Cozart",
+        "Build My Life \u00b7 4 Sundays",
+        "D",
+        43,
+        11
+      ],
+      [
+        "Nathan Walker",
+        "Promises \u00b7 2 Sundays",
+        "G",
+        18,
+        6
+      ]
+    ],
+    "topKeys": [
+      [
+        "Key of D",
+        61
+      ],
+      [
+        "Key of C",
+        56
+      ],
+      [
+        "Key of G",
+        28
+      ],
+      [
+        "Key of A",
+        22
+      ],
+      [
+        "Key of E",
+        16
+      ]
+    ]
+  },
+  "milestones": {
+    "leadership": [
+      {
+        "tag": "Music Direction Transition",
+        "title": "Young Lee & Nathan Walker",
+        "body": "Young Lee stepped up as our new Worship Music Director after Nathan Walker stepped down following 12 years of faithful leadership."
+      },
+      {
+        "tag": "Sound / AV Director",
+        "title": "Owen Osborne",
+        "body": "Officially named Sound/AV Director, taking charge of sound management, equipment, and the technical team."
+      },
+      {
+        "tag": "Staff Worship Leaders",
+        "title": "Jina Yoo & Genia Holder-Cozart",
+        "body": "Jina Yoo transitioned into the Part-Time Staff Worship Music Leader role, serving alongside Genia Holder-Cozart (Choir Director / Worship Leader) as we honor and celebrate Genia ahead of her departure at the end of December 2026."
+      }
+    ],
+    "family": [
+      {
+        "tag": "Welcome, Baby Girls!",
+        "title": "Seikou & Parisa \u00b7 Young Hyun & Abby",
+        "body": "Both families welcomed baby girls into the world this year!"
+      },
+      {
+        "tag": "Adoption Celebration",
+        "title": "Sandra & Nathan",
+        "body": "Brought home Eliana via adoption. We are celebrating with you!"
+      },
+      {
+        "tag": "Praise & Healing",
+        "title": "Young Hyun",
+        "body": "Officially declared cancer-free and in remission!"
+      }
+    ]
+  }
+}
+</script>
+<main id="wr-root"></main>
+<noscript><p style="padding:24px">This Rewind needs JavaScript turned on to show your page.</p></noscript>
+<script>
+
+const esc = s => String(s == null ? '' : s).replace(/[&<>"']/g, c => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' }[c]));
+const DATA = JSON.parse(document.getElementById('rewind-data').textContent);
+const root = document.getElementById('wr-root');
+const reduced = window.matchMedia && matchMedia('(prefers-reduced-motion: reduce)').matches;
+const fmt = n => Number(n).toLocaleString('en-US');
+const sec = (cls, inner, wide) => '<section class="s ' + cls + '"><div class="wrap' + (wide ? ' wide' : '') + '">' + inner + '</div></section>';
+const list = a => (Array.isArray(a) ? a : []);
+
+function animateCount(el) {
+  const target = +el.dataset.count;
+  if (reduced) { el.textContent = fmt(target); return; }
+  const t0 = performance.now(), dur = 1100;
+  (function step(t) {
+    const p = Math.min(1, (t - t0) / dur);
+    const e = 1 - Math.pow(1 - p, 3);
+    el.textContent = fmt(Math.round(target * e));
+    if (p < 1) requestAnimationFrame(step);
+  })(t0);
+}
+
+function observe() {
+  const els = root.querySelectorAll('.rv');
+  if (reduced || !('IntersectionObserver' in window)) {
+    els.forEach(e => { e.classList.add('in'); if (e.dataset.count) e.textContent = fmt(e.dataset.count); });
+    return;
+  }
+  const io = new IntersectionObserver(es => es.forEach(en => {
+    if (!en.isIntersecting) return;
+    en.target.classList.add('in');
+    if (en.target.dataset.count) animateCount(en.target);
+    io.unobserve(en.target);
+  }), { threshold: 0.12 });
+  els.forEach(e => io.observe(e));
+}
+
+function render() {
+  const m = DATA.meta, O = DATA.overview, E = DATA.extra, B = DATA.band, S = DATA.sound, U = DATA.unlocked, M = DATA.milestones, out = [];
+  const tl = (a, extra) => '<div class="tile rv"><b>' + esc(a[0]) + '</b>' + (a[1] ? '<span>' + esc(a[1]) + '</span>' : '') + (extra || '') + '</div>';
+  const rk = (rows, f) => '<ol class="rank">' + rows.map((r, i) => '<li class="rv" style="--d:' + Math.min(i * 45, 450) + 'ms"><span class="n">' + (i + 1) + '</span><span class="t">' + f(r)[0] + '</span><span class="c">' + f(r)[1] + '</span></li>').join('') + '</ol>';
+
+  // 1. Combined Hero Overview
+  out.push('<section class="s c-ink hero" id="top"><div class="shapes" aria-hidden="true"><i class="sh a"></i><i class="sh b"></i><i class="sh c"></i><i class="sh d"></i><i class="sh e"></i></div><div class="wrap">' +
+    '<p class="kicker rv">' + esc(m.church) + ' · RDU · ' + esc(m.year) + '</p>' +
+    '<h1 class="rv">Band &amp; Sound<br><span style="color:var(--sun)">Rewind</span></h1>' +
+    '<p class="lede rv" style="--d:100ms">Love the Triangle. Love the Nations. Thank you for carrying the heart of ' + esc(m.church) + ' every Sunday in ' + esc(m.year) + '.</p>' +
+    '<div class="tiles rv" style="--d:180ms">' +
+      [[O.sundays, 'Sundays'], [O.gatherings, 'Sunday Services'], [O.people, 'people serving'], [O.songs, 'songs']].map(x => '<div class="tile"><b data-count="' + x[0] + '">' + x[0] + '</b><span>' + x[1] + '</span></div>').join('') +
+    '</div>' +
+    '<p class="cue">Scroll ↓</p></div></section>');
+
+  // 2. Combined Impact
+  out.push(sec('c-cream',
+    '<p class="kicker rv">By the numbers · Full Year 2026</p>' +
+    '<h2 class="rv">' + E.totalVolunteerSundays + ' Sunday spots filled.</h2>' +
+    '<p class="intro rv">Across the Band and Sound (AV) teams combined from January through December.</p>' +
+    '<div class="tiles">' +
+      [[E.bandSundayAppearances, 'Band Sunday appearances'], [E.soundSundayAppearances, 'Sound (AV) appearances'], [E.totalSongPerformances, 'total songs played'], [E.avgSongsPerSunday, 'avg songs per Sunday']].map(x => '<div class="tile rv" style="border-color:rgba(13,11,20,.18);background:rgba(13,11,20,.05)"><b>' + x[0] + '</b><span>' + x[1] + '</span></div>').join('') +
+    '</div>'));
+
+  // 3. Busiest Months
+  out.push(sec('c-orchid',
+    '<p class="kicker rv">Peak Seasons</p>' +
+    '<h2 class="rv">Our busiest months.</h2>' +
+    '<p class="intro rv">Months with the most combined Band &amp; Sound (AV) Sunday appearances.</p>' +
+    rk(E.busiestMonths, r => [esc(r[0]) + '<br><small style="font-size:13px;opacity:.75">' + esc(r[1]) + '</small>', r[2] + ' spots'])));
+
+  // 4. Leadership Transitions
+  if (M && list(M.leadership).length) {
+    out.push(sec('c-ink',
+      '<p class="kicker rv">2026 Leadership Milestones</p>' +
+      '<h2 class="rv">Passing the baton &amp; stepping up.</h2>' +
+      '<p class="intro rv">Honoring years of faithfulness and celebrating new chapters in leadership.</p>' +
+      '<div class="cards">' + M.leadership.map((item, i) => '<div class="card rv" style="--d:' + i * 80 + 'ms"><p class="kicker" style="color:var(--sun);margin:0 0 6px">' + esc(item.tag) + '</p><h3>' + esc(item.title) + '</h3><p>' + esc(item.body) + '</p></div>').join('') + '</div>'));
+  }
+
+  // ================= PART 1: BAND =================
+  out.push(sec('c-sun',
+    '<p class="kicker rv">Part 1 · ' + esc(m.church) + '</p>' +
+    '<h2 class="rv">The Band.</h2>' +
+    '<p class="intro rv">' + B.people + ' musicians and vocalists leading our church in worship across ' + B.sundays + ' Sunday Services (averaging ' + E.avgBandSize + ' people per Sunday, peaking at ' + E.largestBandCount + ' on ' + esc(E.largestBandDates) + ').</p>' +
+    '<div class="tiles">' +
+      [[B.sundays, 'Sundays'], [B.people, 'band members'], [B.songs, 'songs sung'], [B.newSongs, 'new songs']].map(x => '<div class="tile rv"><b>' + x[0] + '</b><span>' + x[1] + '</span></div>').join('') +
+    '</div>'));
+
+  if (list(B.topSongs).length) {
+    out.push(sec('c-cream',
+      '<p class="kicker rv">Band · Songs</p>' +
+      '<h2 class="rv">We sang ' + B.songs + ' songs this year.</h2>' +
+      '<p class="intro rv">' + E.repeatSongsCount + ' songs returned multiple times and ' + E.oneTimeSongsCount + ' were sung once, peaking at ' + E.biggestSetlistCount + ' songs on ' + esc(E.biggestSetlistDates) + '.</p>' +
+      rk(B.topSongs, r => [esc(r[0]), r[1] + ' Sundays'])));
+  }
+
+  if (list(B.topNewSongs).length) {
+    out.push(sec('c-coral',
+      '<p class="kicker rv">Band · New Songs</p>' +
+      '<div class="big rv">' + B.newSongs + '</div>' +
+      '<h2 class="rv">new songs joined the setlist.</h2>' +
+      '<p class="intro rv">A movement keeps singing new songs. Thank you for learning every one.</p>' +
+      '<p class="kicker rv" style="margin-top:10px">The new songs we sang the most</p>' +
+      rk(B.topNewSongs, r => [esc(r[0]) + '<br><small style="font-size:13px;opacity:.7">First sung: ' + esc(r[1]) + '</small>', r[2] + ' Sundays'])));
+  }
+
+  if (list(U.topKeys).length) {
+    out.push(sec('c-sky',
+      '<p class="kicker rv">Band · Keys &amp; Tempo</p>' +
+      '<h2 class="rv">Our go-to keys.</h2>' +
+      '<p class="intro rv">The musical keys we sang in most often across 2026.</p>' +
+      rk(U.topKeys, r => [esc(r[0]), r[1] + ' times']) +
+      '<div class="cards" style="margin-top:26px">' +
+        '<div class="card rv"><h3>Fastest BPM</h3><p>' + E.tempos.fastest.map(x => esc(x[0]) + ' (' + esc(x[1]) + ')').join(' · ') + '</p></div>' +
+        '<div class="card rv"><h3>Slowest BPM</h3><p>' + E.tempos.slowest.map(x => esc(x[0]) + ' (' + esc(x[1]) + ')').join(' · ') + '</p></div>' +
+      '</div>'));
+  }
+
+  // Full Band Roster (all 22 people)
+  if (list(B.roster).length) {
+    out.push(sec('c-ink',
+      '<p class="kicker rv">Band · Full Roster</p>' +
+      '<h2 class="rv">' + B.people + ' people served in the Band this year.</h2>' +
+      '<p class="intro rv">Every single musician and vocalist who helped build an environment where people connect with Jesus.</p>' +
+      '<div class="ppl">' + B.roster.map(r => tl(r, '<strong>' + r[2] + '</strong><span>' + (r[2] == 1 ? 'Sunday' : 'Sundays') + '</span>')).join('') + '</div>', true));
+  }
+
+  if (list(B.streaks).length) {
+    out.push(sec('c-blush',
+      '<p class="kicker rv">Band · Consistency</p>' +
+      '<h2 class="rv">Longest streaks.</h2>' +
+      '<p class="intro rv">Thank you for showing up back-to-back Sundays.</p>' +
+      rk(B.streaks, r => [esc(r[0]) + (r[1] ? '<br><small style="font-size:13px;opacity:.7">' + esc(r[1]) + '</small>' : ''), r[2] + ' in a row'])));
+  }
+
+  if (list(E.duos).length) {
+    out.push(sec('c-accent',
+      '<p class="kicker rv">Band · Dynamic Duos</p>' +
+      '<h2 class="rv">Better together.</h2>' +
+      '<p class="intro rv">The teammates who shared the stage the most Sundays in 2026.</p>' +
+      rk(E.duos, r => [esc(r[0]) + '<br><small style="font-size:13px;opacity:.75">' + esc(r[1]) + '</small>', r[2] + ' Sundays'])));
+  }
+
+  if (list(U.variety).length) {
+    out.push(sec('c-orchid',
+      '<p class="kicker rv">Versatility</p>' +
+      '<h2 class="rv">You did the most.</h2>' +
+      '<p class="intro rv">Team members who covered the most varied positions across Band &amp; Sound.</p>' +
+      rk(U.variety, r => [esc(r[0]) + '<br><small style="font-size:13px;opacity:.75">' + esc(r[1]) + '</small>', r[2] + ' roles'])));
+  }
+
+  if (list(U.leaders).length) {
+    out.push(sec('c-ink',
+      '<p class="kicker rv">Band · Worship Leaders</p>' +
+      '<h2 class="rv">You led us there.</h2>' +
+      '<p class="intro rv">Thank you for leading us toward Jesus, week after week.</p>' +
+      '<div class="ppl">' + U.leaders.map(r => '<div class="tile rv"><b>' + esc(r[0]) + '</b><em>Signature song</em><span>' + esc(r[1]) + '</span><em>Go-to key</em><strong>' + esc(r[2]) + '</strong><span>' + r[3] + ' songs led (solo plans)</span><span>' + r[4] + ' Sundays led</span></div>').join('') + '</div>'));
+  }
+
+  if (+B.newCount > 0) {
+    out.push(sec('c-coral',
+      '<p class="kicker rv">Band · New Additions &amp; Returns</p>' +
+      '<div class="big rv">' + B.newCount + '</div>' +
+      '<h2 class="rv">new faces joined the Band this year.</h2>' +
+      '<p class="intro rv">Together they&#39;ve already served ' + B.newSundays + ' Sundays with us, on ' + esc(B.newRoles) + '.</p>' +
+      (B.welcomeBack ? '<div class="card rv" style="margin-top:18px"><p class="kicker" style="margin:0 0 6px">Welcome Back!</p><h3>' + esc(B.welcomeBack.name) + '</h3><p>' + esc(B.welcomeBack.note) + ' (' + B.welcomeBack.sundays + ' Sundays served in 2026)</p></div>' : '')));
+  }
+
+  if (list(B.newPeople).length) {
+    out.push(sec('c-ink',
+      '<p class="kicker rv">Band · Welcome</p>' +
+      '<h2 class="rv">Welcome our new Band members!</h2>' +
+      '<p class="intro rv">We&#39;re a family first, and we&#39;re glad you&#39;re part of the team.</p>' +
+      '<div class="ppl">' + B.newPeople.map(r => tl(r, '<strong>' + r[2] + '</strong><span>' + (r[2] == 1 ? 'Sunday' : 'Sundays') + '</span>')).join('') + '</div>'));
+  }
+
+  // ================= PART 2: SOUND (AV) =================
+  out.push(sec('c-blush',
+    '<p class="kicker rv">Part 2 · ' + esc(m.church) + '</p>' +
+    '<h2 class="rv">Sound (AV) Team.</h2>' +
+    '<p class="intro rv">Making every word clear and every room ready across ' + S.sundays + ' Sunday Services (' + E.soundSundayAppearances + ' total Sunday shifts filled).</p>' +
+    '<div class="tiles">' +
+      [[S.sundays, 'Sundays'], [S.gatherings, 'Sunday Services'], [S.people, 'Sound (AV) members'], [E.soundSundayAppearances, 'Sunday shifts']].map(x => '<div class="tile rv"><b>' + x[0] + '</b><span>' + x[1] + '</span></div>').join('') +
+    '</div>'));
+
+  if (list(S.roster).length) {
+    out.push(sec('c-ink',
+      '<p class="kicker rv">Sound (AV) · Full Roster</p>' +
+      '<h2 class="rv">' + S.people + ' people served on Sound (AV) this year.</h2>' +
+      '<p class="intro rv">Faithfully serving behind the board every Sunday.</p>' +
+      '<p class="kicker rv" style="margin-top:8px">Sundays served · thank you for your ministry!</p>' +
+      '<div class="ppl">' + S.roster.map(r => tl(r, '<strong>' + r[2] + '</strong><span>' + (r[2] == 1 ? 'Sunday' : 'Sundays') + '</span>')).join('') + '</div>'));
+  }
+
+  if (list(S.streaks).length) {
+    out.push(sec('c-sky',
+      '<p class="kicker rv">Sound (AV) · Consistency</p>' +
+      '<h2 class="rv">Longest streaks.</h2>' +
+      '<p class="intro rv">Thank you for showing up back-to-back Sundays.</p>' +
+      rk(S.streaks, r => [esc(r[0]) + (r[1] ? '<br><small style="font-size:13px;opacity:.7">' + esc(r[1]) + '</small>' : ''), r[2] + ' in a row'])));
+  }
+
+  // ================= FAMILY & LIFE VICTORIES =================
+  if (M && list(M.family).length) {
+    out.push(sec('c-cream',
+      '<p class="kicker rv">Family Additions &amp; Health Victories</p>' +
+      '<h2 class="rv">More than a team, a family.</h2>' +
+      '<p class="intro rv">Celebrating the life milestones and answered prayers God gave our community in ' + esc(m.year) + '.</p>' +
+      '<div class="cards">' + M.family.map((item, i) => '<div class="card rv" style="--d:' + i * 80 + 'ms"><p class="kicker" style="margin:0 0 6px">' + esc(item.tag) + '</p><h3>' + esc(item.title) + '</h3><p>' + esc(item.body) + '</p></div>').join('') + '</div>'));
+  }
+
+  // ================= CLOSING =================
+  out.push(sec('c-sun',
+    '<p class="kicker rv">Looking ahead · Love the Triangle. Love the Nations.</p>' +
+    '<h2 class="rv">' + (+m.year + 1) + ' is a new chapter.</h2>' +
+    '<p class="lede rv">Every Sunday we gather, on stage and behind the board, we get to offer our city a preview of the coming kingdom.</p>' +
+    '<p class="intro rv" style="--d:120ms">In ' + (+m.year + 1) + ', let&#39;s keep pursuing Jesus with everything we have, growing in our craft, and making room for new voices and new hands to serve. Together, let&#39;s keep leading a diverse church of every tribe, tongue, and nation into deeper worship, right here in the Triangle and to the ends of the earth.</p>' +
+    (m.closingLine ? '<p class="shout rv" style="color:var(--ink)">' + esc(m.closingLine) + '</p>' : '')));
+
+  out.push(sec('c-ink',
+    '<h1 class="rv">Thank you!</h1>' +
+    '<p class="lede rv" style="margin-bottom:14px">Love the Triangle. Love the Nations.</p><p class="shout rv" style="font-size:clamp(26px,7vw,44px)">— ' + esc(m.church) + ' Band &amp; Sound (AV)</p>' +
+    '<a class="top" href="#top">Back to top ↑</a>'));
+
+  root.innerHTML = out.join('');
+}
+
+render();
+observe();
+
+</script>
+</body>
+</html>
