@@ -165,6 +165,7 @@ body[data-editor="off"] #wr-edit-btn,body[data-editor="off"] #wr-panel{display:n
     "largestBandDates": "Apr 5 & Oct 11",
     "soundSundayAppearances": 52,
     "totalVolunteerSundays": 335,
+    "totalServiceHours": "1,906+",
     "busiestMonths": [
       [
         "November",
@@ -392,22 +393,26 @@ body[data-editor="off"] #wr-edit-btn,body[data-editor="off"] #wr-panel{display:n
       [
         "Eric Chow",
         "Bass Guitar",
-        9
+        9,
+        "Jun 14"
       ],
       [
         "Franklin McMahan",
         "Vocals \u00b7 Percussion",
-        9
+        9,
+        "Aug 9"
       ],
       [
         "Alan Love",
         "Vocals",
-        7
+        7,
+        "May 17"
       ],
       [
         "Grace Chow",
         "Violin",
-        5
+        5,
+        "Aug 23"
       ]
     ],
     "songs": 95,
@@ -725,7 +730,7 @@ function render() {
     '<h2 class="rv">' + E.totalVolunteerSundays + ' Sunday spots filled.</h2>' +
     '<p class="intro rv">Across the Band and Sound (AV) teams combined from January through December.</p>' +
     '<div class="tiles">' +
-      [[E.bandSundayAppearances, 'Band Sunday appearances'], [E.soundSundayAppearances, 'Sound (AV) appearances'], [E.totalSongPerformances, 'total songs played'], [E.avgSongsPerSunday, 'avg songs per Sunday']].map(x => '<div class="tile rv" style="border-color:rgba(13,11,20,.18);background:rgba(13,11,20,.05)"><b>' + x[0] + '</b><span>' + x[1] + '</span></div>').join('') +
+      [[E.bandSundayAppearances, 'Band Sunday appearances'], [E.soundSundayAppearances, 'Sound (AV) appearances'], [E.totalServiceHours, 'total service hours'], [E.totalSongPerformances, 'total songs played']].map(x => '<div class="tile rv" style="border-color:rgba(13,11,20,.18);background:rgba(13,11,20,.05)"><b>' + x[0] + '</b><span>' + x[1] + '</span></div>').join('') +
     '</div>'));
 
   // 3. Busiest Months
@@ -838,7 +843,7 @@ function render() {
       '<p class="kicker rv">Band · Welcome</p>' +
       '<h2 class="rv">Welcome our new Band members!</h2>' +
       '<p class="intro rv">We&#39;re a family first, and we&#39;re glad you&#39;re part of the team.</p>' +
-      '<div class="ppl">' + B.newPeople.map(r => tl(r, '<strong>' + r[2] + '</strong><span>' + (r[2] == 1 ? 'Sunday' : 'Sundays') + '</span>')).join('') + '</div>'));
+      '<div class="ppl">' + B.newPeople.map(r => tl(r, '<strong>' + r[2] + '</strong><span>' + (r[2] == 1 ? 'Sunday' : 'Sundays') + (r[3] ? ' · First: ' + esc(r[3]) : '') + '</span>')).join('') + '</div>'));
   }
 
   // ================= PART 2: SOUND (AV) =================
