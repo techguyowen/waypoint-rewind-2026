@@ -39,7 +39,14 @@ h2 em,h1 em{font-style:normal;text-decoration:underline;text-decoration-thicknes
 /* reveal */
 .rv{opacity:0;transform:translateY(26px);transition:opacity .7s cubic-bezier(.2,.7,.2,1) var(--d,0ms),transform .7s cubic-bezier(.2,.7,.2,1) var(--d,0ms)}
 .rv.in{opacity:1;transform:none}
-@media (prefers-reduced-motion:reduce){.rv{opacity:1;transform:none;transition:none}.cue,.sh{animation:none!important}html{scroll-behavior:auto}}
+@media (prefers-reduced-motion:no-preference){
+  @supports ((animation-timeline:view()) and (animation-range:entry)){
+    @keyframes rv-in{from{opacity:0;transform:translateY(26px)}to{opacity:1;transform:none}}
+    .rv{opacity:1;transform:none;transition:none;animation:rv-in auto linear both;animation-timeline:view();animation-range:entry 0% entry 35%}
+  }
+}
+@media (forced-colors:active){.tile,.card,.pill{border:1.5px solid CanvasText}}
+@media (prefers-reduced-motion:reduce){.rv{opacity:1;transform:none;transition:none;animation:none}.cue,.sh{animation:none!important}html{scroll-behavior:auto}}
 /* ranked list */
 .rank{list-style:none;margin:0;padding:0;display:grid;gap:14px}
 .rank li{display:grid;grid-template-columns:34px 1fr auto;column-gap:10px;row-gap:6px;align-items:baseline}
